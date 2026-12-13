@@ -1,5 +1,4 @@
 ---
-import "../styles/global.css";
 const { title = "Портфолио" } = Astro.props;
 ---
 
@@ -10,7 +9,7 @@ const { title = "Портфолио" } = Astro.props;
         <meta name="viewport" content="width=device-width" />
         <title>{title}</title>
     </head>
-    <body class="bg-mauve-100">
+    <body>
         <slot />
     </body>
 </html>

@@ -1,10 +1,12 @@
 ---
+import "../styles/global.css";
 import Layout from "../layouts/Layout.astro";
+import Button from "../components/Button.astro";
 ---
 
 <Layout>
     <main class="mx-auto max-w-3xl px-6 py-16">
-        <div class="flex items-center flex-col gap-3">
+        <div class="flex items-center flex-col gap-6">
             <h2 class="font-semibold text-xl text-primary">
                 &#123; Программист &#125;
             </h2>
@@ -13,6 +15,9 @@ import Layout from "../layouts/Layout.astro";
                 Разрабатываю приложения, делаю дизайн, <br />
                 настраиваю платформы и создаю решения
             </p>
+            <a href="#contacts">
+                <Button>Связаться со мной</Button>
+            </a>
         </div>
     </main>
 </Layout>
