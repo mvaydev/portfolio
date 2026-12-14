@@ -46,4 +46,9 @@
     p {
         font-size: var(--text-base);
     }
+
+    a:hover {
+        color: var(--color-primary);
+        transition-duration: var(--default-transition-duration);
+    }
 }
