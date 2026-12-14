@@ -1,0 +1,33 @@
+---
+import Badge from "./Badge.astro";
+
+interface Props {
+    title: string;
+    description: string;
+    link?: {
+        href: string;
+        text: string;
+    };
+    skills?: string[];
+}
+
+const { title, description, link, skills } = Astro.props;
+---
+
+<article class="flex flex-col gap-3">
+    <h2 class="text-xl">{title}</h2>
+    {link && (
+        <a
+            href={link.href}
+            class="text-primary hover:text-primary-dark font-medium text-sm"
+        >
+            {link.text}
+        </a>
+    )}
+    <p class="text-base">{description}</p>
+    <div class="flex gap-3">
+        {skills?.map((skill) => (
+            <Badge>{skill}</Badge>
+        ))}
+    </div>
+</article>
