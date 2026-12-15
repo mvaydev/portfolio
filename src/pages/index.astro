@@ -3,6 +3,7 @@ import "../styles/global.css";
 import Layout from "../layouts/Layout.astro";
 import Button from "../components/Button.astro";
 import Project from "../components/Project.astro";
+import Job from "../components/Job.astro";
 
 interface Project {
     title: string;
@@ -36,6 +37,46 @@ const projects: Project[] = [
             "Разнообразный и богатый опыт говорит нам, что повышение уровня гражданского сознания, а также свежий взгляд на привычные вещи — безусловно открывает новые горизонты для.",
         link: "https://github.com/mvaydev/blog",
         skills: ["Express.js", "React", "PostgreSQL"],
+    },
+];
+
+interface Job {
+    title: string;
+    description: string;
+    company: string;
+    companyLink?: string;
+    skills?: string[];
+    period: {
+        start: string;
+        end: string;
+    };
+}
+const jobs: Job[] = [
+    {
+        title: "Куратор/тьютор обучения",
+        description:
+            "Разнообразный и богатый опыт говорит нам, что повышение уровня гражданского сознания, а также свежий взгляд на привычные вещи — безусловно открывает новые горизонты для.",
+        company: "KIBERone",
+        companyLink: "https://bratsk.kiber-one.com/",
+        skills: ["Windows", "Linux", "Преподование", "Python"],
+        period: { start: "сент. 2024", end: "СЕЙЧАС" },
+    },
+    {
+        title: "Системный администратор",
+        description:
+            "Разнообразный и богатый опыт говорит нам, что повышение уровня гражданского сознания, а также свежий взгляд на привычные вещи — безусловно открывает новые горизонты для.",
+        company: "Эликт",
+        companyLink: "https://elikt.ru/",
+        skills: ["CCTV", "Linux", "Преподование", "Python"],
+        period: { start: "май. 2025", end: "сент. 2025" },
+    },
+    {
+        title: "Backend-разработчик",
+        description:
+            "Разнообразный и богатый опыт говорит нам, что повышение уровня гражданского сознания, а также свежий взгляд на привычные вещи — безусловно открывает новые горизонты для.",
+        company: "KIBERone",
+        skills: ["Nest.js", "ClickHouse", "PostgreSQL", "Микросервисы"],
+        period: { start: "июль. 2024", end: "окт. 2024" },
     },
 ];
 ---
@@ -112,6 +153,19 @@ const projects: Project[] = [
             <div class="flex flex-col gap-12">
                 {projects.map((proj) => (
                     <Project {...proj} />
+                ))}
+            </div>
+        </section>
+
+        <!-- Experience -->
+        <section
+            class="flex flex-col gap-6 col-span-full md:col-span-9 scroll-mt-8"
+            id="experience"
+        >
+            <h1 class="text-2xl">ОПЫТ РАБОТЫ</h1>
+            <div class="flex flex-col gap-y-12">
+                {jobs.map((job) => (
+                    <Job {...job} />
                 ))}
             </div>
         </section>

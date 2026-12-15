@@ -27,7 +27,7 @@ const { title, description, link, skills } = Astro.props;
     </div>
 
     <p class="text-base">{description}</p>
-    <div class="flex gap-3">
+    <div class="flex flex-wrap gap-2">
         {skills?.map((skill) => (
             <Badge>{skill}</Badge>
         ))}
