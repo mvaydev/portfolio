@@ -1,17 +1,16 @@
-@import url("https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap");
 @import "tailwindcss";
 
 @theme {
     --color-primary: #3574d9;
-    --color-primary-dark: #2665ca;
+    --color-primary-dark: #2056ac;
     --color-primary-light: #e4eeff;
     --color-heading: #151416;
     --color-body: #4d4d4d;
     --color-light: #fdfdfc;
 
     --font-sans:
-        "Noto Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
-        Arial, sans-serif;
+        "Noto Sans Variable", -apple-system, BlinkMacSystemFont, "Segoe UI",
+        Roboto, Arial, sans-serif;
 }
 
 @layer base {
@@ -48,7 +47,7 @@
     }
 
     a:hover {
-        color: var(--color-primary);
+        color: var(--color-primary-dark);
         transition-duration: var(--default-transition-duration);
     }
 }
