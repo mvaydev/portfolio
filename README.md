@@ -6,4 +6,5 @@
 - Стили — Tailwind CSS
 - Пакеты — Bun
 - Шрифт — Noto Sans
+- Иконки — Phosphor, Simple Icons
 - Дизайн — Figma
