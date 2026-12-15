@@ -1,0 +1,17 @@
+---
+interface Props {
+    link: string;
+}
+
+const { link } = Astro.props;
+---
+
+<li>
+    <a
+        href={link}
+        class="text-base text-heading inline-flex gap-2 items-center hover:text-primary duration-150"
+        target="_blank"
+    >
+        <slot />
+    </a>
+</li>

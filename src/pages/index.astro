@@ -4,6 +4,9 @@ import Layout from "../layouts/Layout.astro";
 import Button from "../components/Button.astro";
 import Project from "../components/Project.astro";
 import Job from "../components/Job.astro";
+import Contact from "../components/Contact.astro";
+
+import { Icon } from "astro-icon/components";
 
 interface Project {
     title: string;
@@ -82,7 +85,7 @@ const jobs: Job[] = [
 ---
 
 <Layout>
-    <main class="mx-auto max-w-6xl px-6 grid grid-cols-12 gap-y-26 gap-x-6">
+    <main class="mx-auto 2xl:max-w-7xl xl:max-w-6xl px-6 grid grid-cols-12 gap-y-26 gap-x-6">
         <div class="flex flex-col col-span-full min-h-svh">
             <!-- Navbar -->
             <nav class="mx-auto w-fit py-6">
@@ -168,6 +171,37 @@ const jobs: Job[] = [
                     <Job {...job} />
                 ))}
             </div>
+        </section>
+
+        <section class="flex flex-col gap-6 col-span-full md:col-span-6 md:col-start-6">
+            <h2>КОНТАКТЫ</h2>
+            <p>
+                Хотите предложить работу или есть интересный проект? Готов
+                обсудить с вами детали. Пишите в Telegram или отправляйте письмо
+                и я свяжусь с вами!
+            </p>
+            <ul class="flex flex-col gap-2">
+                <Contact link="mailto:mvaydev@gmail.com?subject=Предложение работы&body=Здравствуйте!">
+                    <Icon name="ph:mailbox-fill" class="text-primary" />
+                    <span>mvaydev@gmail.com</span>
+                </Contact>
+                <Contact link="tel:+79996846621">
+                    <Icon name="ph:phone-fill" class="text-primary" />
+                    <span>7 (999) 684-66-21</span>
+                </Contact>
+                <Contact link="https://t.me/invizzzze">
+                    <Icon name="simple-icons:telegram" class="text-primary" />
+                    <span>invizzzze</span>
+                </Contact>
+                <Contact link="https://github.com/mvaydev">
+                    <Icon name="simple-icons:github" class="text-primary" />
+                    mvaydev
+                </Contact>
+            </ul>
+            <p class="inline-flex items-center gap-2">
+                <Icon name="ph:clock" size={20} />
+                <span>Иркутск (UTC+8 / МСК+5)</span>
+            </p>
         </section>
     </main>
 </Layout>

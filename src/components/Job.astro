@@ -18,7 +18,7 @@ const { title, description, company, companyLink, skills, period } =
     Astro.props;
 ---
 
-<article class="flex flex-col sm:grid sm:grid-cols-9 gap-x-6 gap-y-4">
+<article class="flex flex-col md:grid md:grid-cols-9 gap-x-6 gap-y-4">
     <p class="text-sm sm:col-span-2">
         {period.start} — {period.end}
     </p>
@@ -27,11 +27,12 @@ const { title, description, company, companyLink, skills, period } =
             {title} •{" "}
             {companyLink ? (
                 <a
-                    class="hover:text-primary duration-150 inline-flex items-center"
+                    class="hover:text-primary duration-150 inline-flex items-center gap-0.5"
                     href={companyLink}
+                    target="_blank"
                 >
                     {company}
-                    <Icon name="ph:arrow-up-right-bold" />
+                    <Icon name="ph:arrow-up-right-bold" size={16} />
                 </a>
             ) : (
                 company
